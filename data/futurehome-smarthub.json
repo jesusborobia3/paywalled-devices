@@ -1,16 +1,24 @@
 {
   "id": "futurehome-smarthub",
-  "device": "Smart home hub",
+  "device": "Smarthub",
   "maker": "Futurehome",
   "category": "smart-home",
   "lock_type": "subscription",
-  "locked_feature": "After bankruptcy and new ownership, a mandatory yearly subscription was introduced; without it the hub and its local functions became largely unusable for about 30,000 customers.",
-  "price": "about $117/year",
-  "since": "2025",
-  "notes": "Louis Rossmann publicly pledged $5,000 to whoever restores bricked hubs.",
+  "locked_feature": "After the company's bankruptcy, a mandatory yearly subscription was introduced from 26 June 2025; without it, device control and automations stop working and owners can only manage households and reset the hub.",
+  "price": "1,188 NOK/year at launch (about $117); the official FAQ now lists 1,380 NOK/year",
+  "since": "2025-06",
+  "notes": "Louis Rossmann publicly pledged $5,000 to whoever restores the hubs.",
   "alternatives": [
-    {"name": "Home Assistant (replace the hub, re-pair Z-Wave/Zigbee devices)", "url": "https://www.home-assistant.io/", "status": "partial"}
+    {
+      "name": "Home Assistant — replace the hub and re-pair Z-Wave/Zigbee devices",
+      "url": "https://www.home-assistant.io/",
+      "status": "partial"
+    }
   ],
-  "sources": ["https://fighttorepair.substack.com/p/gotcha-how-smart-device-makers-are"],
-  "verified": false
+  "sources": [
+    "https://support.futurehome.no/hc/en-no/articles/28158944965277-FAQ-Subscription",
+    "https://tech.slashdot.org/story/25/07/28/2211238",
+    "https://fighttorepair.substack.com/p/gotcha-how-smart-device-makers-are"
+  ],
+  "verified": true
 }

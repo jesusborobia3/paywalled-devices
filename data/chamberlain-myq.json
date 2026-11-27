@@ -4,13 +4,21 @@
   "maker": "Chamberlain / LiftMaster",
   "category": "garage",
   "lock_type": "api-shutdown",
-  "locked_feature": "Third-party access was restricted and users steered to paid partnerships, breaking HomeKit, Google Home and custom automations.",
+  "locked_feature": "In November 2023 Chamberlain blocked what it called \"unauthorized usage\" of the myQ cloud by third-party apps, breaking Home Assistant, Homebridge and custom automations; integrations were offered only through paid partnerships.",
   "price": null,
-  "since": null,
-  "notes": null,
+  "since": "2023-11",
+  "notes": "Home Assistant removed its myQ integration in release 2023.12, saying an open-source project cannot pay a partnership fee.",
   "alternatives": [
-    {"name": "ratgdo — open-source board with local control via ESPHome, HomeKit or dry contacts", "url": "https://ratgdo.com/", "status": "full"}
+    {
+      "name": "ratgdo — open-source board with local control via ESPHome, HomeKit or dry contacts",
+      "url": "https://paulwieland.github.io/ratgdo/",
+      "status": "full"
+    }
   ],
-  "sources": ["https://www.gadgetreview.com/why-one-garage-door-hacker-is-fighting-big-techs-subscription-creep"],
-  "verified": false
+  "sources": [
+    "https://www.home-assistant.io/blog/2023/11/06/removal-of-myq-integration/",
+    "https://9to5mac.com/2023/11/08/chamberlain-myq-blocks-homebridge/",
+    "https://www.gadgetreview.com/why-one-garage-door-hacker-is-fighting-big-techs-subscription-creep"
+  ],
+  "verified": true
 }

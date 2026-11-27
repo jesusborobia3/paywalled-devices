@@ -1,0 +1,29 @@
+{
+  "id": "belkin-wemo",
+  "device": "Wemo smart plugs, switches and appliances",
+  "maker": "Belkin",
+  "category": "smart-home",
+  "lock_type": "cloud-required",
+  "locked_feature": "Belkin shut down the Wemo cloud and app for most products on 31 January 2026: remote access, Alexa and Google Assistant integration and setup through the app stopped working, along with firmware updates.",
+  "price": null,
+  "since": "2026-01",
+  "notes": "Devices already added to Apple HomeKit and Thread-based models keep working, according to Belkin.",
+  "alternatives": [
+    {
+      "name": "Home Assistant Wemo integration (local, via pywemo)",
+      "url": "https://www.home-assistant.io/integrations/wemo/",
+      "status": "partial"
+    },
+    {
+      "name": "pywemo — set up and control devices locally without a Belkin account",
+      "url": "https://github.com/pywemo/pywemo",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://www.belkin.com/support/wemo",
+    "https://techcrunch.com/2025/07/10/belkin-ends-support-for-most-wemo-devices-and-its-wemo-app",
+    "https://www.macrumors.com/2025/07/10/belkin-ending-wemo-support/"
+  ],
+  "verified": true
+}

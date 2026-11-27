@@ -14,7 +14,7 @@ def good():
         "lock_type": "subscription", "locked_feature": "Everything",
         "price": "$5/month", "since": "2025-06", "notes": None,
         "alternatives": [{"name": "Libre", "url": "https://example.org", "status": "full"}],
-        "sources": ["https://example.com/a"], "verified": True,
+        "sources": ["https://example.com/a", "https://example.net/b"], "verified": True,
     }
 
 
@@ -82,6 +82,36 @@ class LoadAndRenderTests(unittest.TestCase):
     def test_repo_data_is_valid(self):
         entries = pdlib.load_entries()
         self.assertGreaterEqual(len(entries), 1)
+
+
+class VerificationAndLinksTests(unittest.TestCase):
+    def test_verified_needs_two_distinct_sources(self):
+        e = good(); e["sources"] = ["https://example.com/a", "https://example.com/a"]
+        self.assertIn("verified entries need at least two distinct sources", pdlib.validate_entry(e))
+
+    def test_unverified_single_source_ok(self):
+        e = good(); e["sources"] = ["https://example.com/a"]; e["verified"] = False
+        self.assertEqual(pdlib.validate_entry(e), [])
+
+    def test_contrib_url_local_and_repo(self):
+        self.assertEqual(pdlib.contrib_url(), "CONTRIBUTING.txt")
+        self.assertEqual(pdlib.contrib_url("https://github.com/x/y/"),
+                         "https://github.com/x/y/blob/main/CONTRIBUTING.md")
+
+    def test_page_uses_contrib_link_everywhere(self):
+        e = good(); e["alternatives"] = []
+        url = "https://github.com/x/y/blob/main/CONTRIBUTING.md"
+        out = pdlib.render_page([e], "{{CARDS}}<a href=\"{{CONTRIB}}\">", url)
+        self.assertEqual(out.count(url), 2)
+        self.assertNotIn("CONTRIBUTING.md\"", out.replace(url, ""))
+
+    def test_build_writes_site_with_local_contributing(self):
+        import subprocess
+        root = Path(pdlib.__file__).parent
+        r = subprocess.run([sys.executable, "build.py"], cwd=root, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertTrue((root / "site" / "CONTRIBUTING.txt").exists())
+        self.assertIn('href="CONTRIBUTING.txt"', (root / "site" / "index.html").read_text())
 
 
 if __name__ == "__main__":

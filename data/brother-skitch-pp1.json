@@ -1,0 +1,23 @@
+{
+  "id": "brother-skitch-pp1",
+  "device": "Skitch PP1 embroidery machine (Artspira app)",
+  "maker": "Brother",
+  "category": "craft",
+  "lock_type": "subscription",
+  "locked_feature": "The machine requires the Artspira app; importing your own designs, image digitizing and cross-stitch need the paid Artspira+ plan (per Brother's product page).",
+  "price": null,
+  "since": null,
+  "notes": "Paid tier from launch rather than removed after purchase; listed because the machine cannot be used without the app and buyers often discover the paywall after buying.",
+  "alternatives": [
+    {
+      "name": "ZigZag — open-source embroidery editor that sends designs to the Skitch over Bluetooth",
+      "url": "https://itsfoss.com/news/zigzag-embroidery-software/",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://www.brother-usa.com/products/pp1",
+    "https://itsfoss.com/news/zigzag-embroidery-software/"
+  ],
+  "verified": true
+}

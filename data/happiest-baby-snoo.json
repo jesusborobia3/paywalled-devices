@@ -1,0 +1,17 @@
+{
+  "id": "happiest-baby-snoo",
+  "device": "SNOO smart bassinet",
+  "maker": "Happiest Baby",
+  "category": "baby",
+  "lock_type": "subscription",
+  "locked_feature": "From July 2024, weaning mode and other premium settings in the app moved to a Premium subscription. The company says existing owners keep them and the core rocking works without paying; second-hand owners are the ones most affected.",
+  "price": "$19.99/month",
+  "since": "2024-07",
+  "notes": "New buyers get nine months of Premium included. Rental ($159/month) includes it.",
+  "alternatives": [],
+  "sources": [
+    "https://fortune.com/2024/08/22/snoo-sleeper-bassinet-added-monthly-subscription-parents-mad/",
+    "https://www.statnews.com/2024/09/04/snoo-premium-features-sids-insurance/"
+  ],
+  "verified": true
+}

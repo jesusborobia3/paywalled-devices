@@ -64,6 +64,8 @@ def validate_entry(entry, filename=None):
         errs.append("since must be YYYY or YYYY-MM")
     if not entry["sources"]:
         errs.append("at least one source is required")
+    if entry["verified"] and len(set(entry["sources"])) < 2:
+        errs.append("verified entries need at least two distinct sources")
     for s in entry["sources"]:
         if not (isinstance(s, str) and s.startswith("https://")):
             errs.append(f"source must be an https URL: {s!r}")
@@ -106,7 +108,17 @@ def _e(text):
     return html.escape(text or "", quote=True)
 
 
-def render_card(entry):
+DEFAULT_CONTRIB = "CONTRIBUTING.txt"
+
+
+def contrib_url(repo_url=None):
+    """Where 'add a device' links point: the repo on GitHub, or a local copy."""
+    if repo_url:
+        return repo_url.rstrip("/") + "/blob/main/CONTRIBUTING.md"
+    return DEFAULT_CONTRIB
+
+
+def render_card(entry, contrib=DEFAULT_CONTRIB):
     alts = entry["alternatives"]
     if alts:
         alt_html = "".join(
@@ -115,7 +127,7 @@ def render_card(entry):
             for a in alts
         )
     else:
-        alt_html = '<li class="alt-none">No known alternative yet - <a href="CONTRIBUTING.md">add one</a></li>'
+        alt_html = f'<li class="alt-none">No known alternative yet - <a href="{_e(contrib)}">add one</a></li>'
     srcs = " ".join(
         f'<a href="{_e(s)}" rel="noopener">[{i}]</a>' for i, s in enumerate(entry["sources"], 1)
     )
@@ -134,10 +146,11 @@ def render_card(entry):
     )
 
 
-def render_page(entries, template):
+def render_page(entries, template, contrib=DEFAULT_CONTRIB):
     cats = sorted({e["category"] for e in entries})
     options = "".join(f'<option value="{_e(c)}">{_e(c)}</option>' for c in cats)
-    cards = "\n".join(render_card(e) for e in entries)
+    cards = "\n".join(render_card(e, contrib) for e in entries)
     return (template.replace("{{COUNT}}", str(len(entries)))
                     .replace("{{OPTIONS}}", options)
-                    .replace("{{CARDS}}", cards))
+                    .replace("{{CARDS}}", cards)
+                    .replace("{{CONTRIB}}", _e(contrib)))

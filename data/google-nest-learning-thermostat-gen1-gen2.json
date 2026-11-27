@@ -1,0 +1,23 @@
+{
+  "id": "google-nest-learning-thermostat-gen1-gen2",
+  "device": "Nest Learning Thermostat (1st and 2nd gen)",
+  "maker": "Google Nest",
+  "category": "smart-home",
+  "lock_type": "cloud-required",
+  "locked_feature": "From 25 October 2025 the thermostats no longer connect to the Nest or Google Home apps: remote control and smart features are gone; temperature and schedules can only be changed on the unit.",
+  "price": null,
+  "since": "2025-10",
+  "notes": "Google offered a discounted 4th-gen model until 31 December 2025.",
+  "alternatives": [
+    {
+      "name": "NoLongerEvil — community firmware that points the thermostat to a different server (experimental, flashing can brick it)",
+      "url": "https://github.com/codykociemba/NoLongerEvil-Thermostat",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://support.google.com/googlenest/answer/16233096",
+    "https://www.androidheadlines.com/2025/11/lost-nest-support-this-community-project-revives-old-thermostats.html"
+  ],
+  "verified": true
+}

@@ -1,14 +1,24 @@
 {
   "id": "echelon-connected-bikes",
-  "device": "Connected bikes and rowers",
+  "device": "Connected bikes, rowers and treadmills",
   "maker": "Echelon Fitness",
   "category": "fitness",
   "lock_type": "feature-removed",
-  "locked_feature": "Firmware update removed offline workouts (preloaded and manual modes) and blocked third-party pairing through the QZ app (Strava, Peloton, Apple Health).",
+  "locked_feature": "A firmware update (treadmills from late 2024, bikes in July 2025) made the machines authenticate against Echelon's servers before working, breaking offline use and third-party apps such as QZ (Zwift, Peloton, Strava).",
   "price": null,
-  "since": "2025",
-  "notes": null,
-  "alternatives": [],
-  "sources": ["https://fighttorepair.substack.com/p/gotcha-how-smart-device-makers-are"],
-  "verified": false
+  "since": "2025-07",
+  "notes": "Echelon's own app subscription starts at about $40/month (Ars Technica). The QZ developer advises owners of still-compatible machines to disable firmware updates.",
+  "alternatives": [
+    {
+      "name": "QZ (qdomyos-zwift) — open-source app; works only on machines that have not received the update",
+      "url": "https://github.com/cagnulein/qdomyos-zwift",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://robertoviola.cloud/2025/07/22/how-i-built-qz-and-how-echelon-is-now-breaking-it/",
+    "https://arstechnica.com/gadgets/2025/07/firmware-update-hinders-echelon-smart-home-gym-equipments-ability-to-work-offline/",
+    "https://fighttorepair.substack.com/p/gotcha-how-smart-device-makers-are"
+  ],
+  "verified": true
 }
