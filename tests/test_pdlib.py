@@ -112,6 +112,15 @@ class VerificationAndLinksTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertTrue((root / "site" / "CONTRIBUTING.txt").exists())
         self.assertIn('href="CONTRIBUTING.txt"', (root / "site" / "index.html").read_text())
+        data = json.loads((root / "site" / "devices.json").read_text())
+        self.assertEqual(len(data), len(pdlib.load_entries()))
+
+    def test_real_template_has_header_contribute_link(self):
+        root = Path(pdlib.__file__).parent
+        tpl = (root / "template.html").read_text()
+        out = pdlib.render_page([good()], tpl, "https://github.com/x/y/blob/main/CONTRIBUTING.md")
+        self.assertIn('class="cta"', out)
+        self.assertNotIn("{{", out)
 
 
 if __name__ == "__main__":

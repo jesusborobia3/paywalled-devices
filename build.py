@@ -4,6 +4,7 @@ Usage: python3 build.py                      # validate + build (links to a loca
        python3 build.py --repo-url URL       # links point to URL/blob/main/CONTRIBUTING.md
        python3 build.py --check              # validate only (for CI / PRs)
 """
+import json
 import shutil
 import sys
 from pdlib import ROOT, DEFAULT_CONTRIB, contrib_url, load_entries, render_page
@@ -38,7 +39,9 @@ def main(argv):
         shutil.copyfile(ROOT / "CONTRIBUTING.md", out_dir / DEFAULT_CONTRIB)
     out = out_dir / "index.html"
     out.write_text(render_page(entries, template, contrib), encoding="utf-8")
-    print(f"wrote {out.relative_to(ROOT)} (contribute link: {contrib})")
+    (out_dir / "devices.json").write_text(
+        json.dumps(entries, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"wrote {out.relative_to(ROOT)} + site/devices.json (contribute link: {contrib})")
     return 0
 
 

@@ -9,7 +9,7 @@
   :root { --fg:#1b1b1b; --bg:#fafaf7; --mut:#666; --acc:#b3261e; --ok:#1e7b34; --card:#fff; }
   @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151515; --mut:#aaa; --card:#1f1f1f; } }
   body { font: 16px/1.5 system-ui, sans-serif; color:var(--fg); background:var(--bg); max-width:900px; margin:0 auto; padding:1rem; }
-  header h1 { margin-bottom:.2rem } header p { color:var(--mut); margin-top:0 }
+  header h1 { margin-bottom:.2rem } header p { color:var(--mut); margin-top:0 } header p.cta { color:var(--fg); font-size:.95rem }
   .controls { display:flex; gap:.5rem; margin:1rem 0; flex-wrap:wrap }
   .controls input, .controls select { padding:.5rem; font:inherit; flex:1; min-width:12rem }
   .card { background:var(--card); border:1px solid #8883; border-radius:8px; padding:1rem; margin:1rem 0 }
@@ -25,6 +25,7 @@
 <header>
   <h1>Paywalled Devices</h1>
   <p>{{COUNT}} devices whose features were locked behind a subscription or cloud <em>after</em> people paid for them — with sources, and the open alternatives that get them back.</p>
+  <p class="cta">Got burned by one that is missing? <a href="{{CONTRIB}}">Add it with a pull request</a> · <a href="devices.json">Raw data (JSON)</a></p>
 </header>
 <div class="controls">
   <input id="q" type="search" placeholder="Search device, maker or feature…" aria-label="Search">
@@ -35,7 +36,7 @@
 </main>
 <p id="empty" hidden>No match. Know a case? <a href="{{CONTRIB}}">Add it with a pull request.</a></p>
 <footer>
-  Every entry needs a public source. Entries marked <em>unverified</em> rely on a single secondary source.
+  Every entry needs a public source. Entries marked <em>unverified</em> have fewer than two independent sources.
   Not legal advice; flashing firmware may void warranties. Data is CC BY 4.0 — contributions via pull request.
 </footer>
 <script>

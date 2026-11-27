@@ -9,7 +9,7 @@ Related but different: the [Home Assistant Device Database](https://www.home-ass
 ## How it works
 
 - One JSON file per device in `data/` (file name = `id`).
-- `python3 build.py` validates every entry and writes `site/index.html` (static, no JS framework, no tracking).
+- `python3 build.py` validates every entry and writes `site/index.html` (static, no JS framework, no tracking) and `site/devices.json` (all entries, for reuse).
 - `python3 build.py --check` only validates (run it in CI on pull requests).
 - No dependencies: Python 3.10+ standard library.
 
@@ -32,7 +32,7 @@ Related but different: the [Home Assistant Device Database](https://www.home-ass
 }
 ```
 
-`verified: true` requires a primary source (maker announcement, ToS change, official forum) or two independent secondary sources.
+`verified: true` requires at least two distinct sources (the validator enforces it), ideally one primary: maker announcement, support page, ToS change or official forum.
 
 ## Tests
 
