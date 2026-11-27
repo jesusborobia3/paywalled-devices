@@ -1,0 +1,14 @@
+{
+  "id": "echelon-connected-bikes",
+  "device": "Connected bikes and rowers",
+  "maker": "Echelon Fitness",
+  "category": "fitness",
+  "lock_type": "feature-removed",
+  "locked_feature": "Firmware update removed offline workouts (preloaded and manual modes) and blocked third-party pairing through the QZ app (Strava, Peloton, Apple Health).",
+  "price": null,
+  "since": "2025",
+  "notes": null,
+  "alternatives": [],
+  "sources": ["https://fighttorepair.substack.com/p/gotcha-how-smart-device-makers-are"],
+  "verified": false
+}

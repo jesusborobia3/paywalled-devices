@@ -1,0 +1,16 @@
+{
+  "id": "chamberlain-myq",
+  "device": "myQ garage door openers",
+  "maker": "Chamberlain / LiftMaster",
+  "category": "garage",
+  "lock_type": "api-shutdown",
+  "locked_feature": "Third-party access was restricted and users steered to paid partnerships, breaking HomeKit, Google Home and custom automations.",
+  "price": null,
+  "since": null,
+  "notes": null,
+  "alternatives": [
+    {"name": "ratgdo — open-source board with local control via ESPHome, HomeKit or dry contacts", "url": "https://ratgdo.com/", "status": "full"}
+  ],
+  "sources": ["https://www.gadgetreview.com/why-one-garage-door-hacker-is-fighting-big-techs-subscription-creep"],
+  "verified": false
+}

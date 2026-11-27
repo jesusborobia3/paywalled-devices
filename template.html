@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paywalled Devices — hardware you bought, features they locked</title>
+<meta name="description" content="A sourced directory of devices whose features were locked behind a subscription or cloud after purchase, and the open alternatives that get them back.">
+<style>
+  :root { --fg:#1b1b1b; --bg:#fafaf7; --mut:#666; --acc:#b3261e; --ok:#1e7b34; --card:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151515; --mut:#aaa; --card:#1f1f1f; } }
+  body { font: 16px/1.5 system-ui, sans-serif; color:var(--fg); background:var(--bg); max-width:900px; margin:0 auto; padding:1rem; }
+  header h1 { margin-bottom:.2rem } header p { color:var(--mut); margin-top:0 }
+  .controls { display:flex; gap:.5rem; margin:1rem 0; flex-wrap:wrap }
+  .controls input, .controls select { padding:.5rem; font:inherit; flex:1; min-width:12rem }
+  .card { background:var(--card); border:1px solid #8883; border-radius:8px; padding:1rem; margin:1rem 0 }
+  .card h2 { font-size:1.15rem; margin:0 0 .3rem } .card h3 { font-size:.95rem; margin:.6rem 0 .2rem }
+  .tags span { font-size:.8rem; border:1px solid #8886; border-radius:99px; padding:0 .5rem; margin-right:.3rem }
+  .meta, .sources, .notes { color:var(--mut); font-size:.9rem }
+  .alt-full { color:var(--ok); font-weight:600 } .alt-partial { color:#b26a00; font-weight:600 } .alt-none { color:var(--acc) }
+  .unverified { font-size:.75rem; color:var(--acc); border:1px solid var(--acc); border-radius:4px; padding:0 .3rem }
+  footer { color:var(--mut); font-size:.85rem; margin-top:2rem }
+</style>
+</head>
+<body>
+<header>
+  <h1>Paywalled Devices</h1>
+  <p>{{COUNT}} devices whose features were locked behind a subscription or cloud <em>after</em> people paid for them — with sources, and the open alternatives that get them back.</p>
+</header>
+<div class="controls">
+  <input id="q" type="search" placeholder="Search device, maker or feature…" aria-label="Search">
+  <select id="cat" aria-label="Category"><option value="">All categories</option>{{OPTIONS}}</select>
+</div>
+<main id="list">
+{{CARDS}}
+</main>
+<p id="empty" hidden>No match. Know a case? <a href="CONTRIBUTING.md">Add it with a pull request.</a></p>
+<footer>
+  Every entry needs a public source. Entries marked <em>unverified</em> rely on a single secondary source.
+  Not legal advice; flashing firmware may void warranties. Data is CC BY 4.0 — contributions via pull request.
+</footer>
+<script>
+  const q = document.getElementById('q'), cat = document.getElementById('cat');
+  const cards = [...document.querySelectorAll('.card')], empty = document.getElementById('empty');
+  function filter() {
+    const t = q.value.trim().toLowerCase(), c = cat.value; let n = 0;
+    for (const el of cards) {
+      const show = (!c || el.dataset.category === c) && (!t || el.dataset.search.includes(t));
+      el.hidden = !show; if (show) n++;
+    }
+    empty.hidden = n > 0;
+  }
+  q.addEventListener('input', filter); cat.addEventListener('change', filter);
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "futurehome-smarthub",
+  "device": "Smart home hub",
+  "maker": "Futurehome",
+  "category": "smart-home",
+  "lock_type": "subscription",
+  "locked_feature": "After bankruptcy and new ownership, a mandatory yearly subscription was introduced; without it the hub and its local functions became largely unusable for about 30,000 customers.",
+  "price": "about $117/year",
+  "since": "2025",
+  "notes": "Louis Rossmann publicly pledged $5,000 to whoever restores bricked hubs.",
+  "alternatives": [
+    {"name": "Home Assistant (replace the hub, re-pair Z-Wave/Zigbee devices)", "url": "https://www.home-assistant.io/", "status": "partial"}
+  ],
+  "sources": ["https://fighttorepair.substack.com/p/gotcha-how-smart-device-makers-are"],
+  "verified": false
+}
