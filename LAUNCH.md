@@ -3,7 +3,7 @@
 ## Checklist before posting
 
 - [ ] Create a public GitHub repo (account decision pending: phase 4c), push, and enable Pages ("GitHub Actions" source). `pages.yml` builds with `--repo-url` so the contribute links point to GitHub.
-- [x] Have at least 10 entries (10, all verified with two or more sources).
+- [x] Have at least 10 entries (13, all verified with two or more sources).
 - [ ] Open the site from Pages on mobile and check search and filter.
 - [ ] Open 3 or 4 "good first issue" issues, such as "Add HP Instant Ink" with the sources already linked, so the first contributors have an easy start.
 - [ ] Read each subreddit's self-promotion rules on the day you post. r/selfhosted and r/homeassistant both limit self-promotion, so post as a contributor-wanted open dataset, not a product.
@@ -23,7 +23,7 @@ Every time a maker pulls an API or puts a feature behind a subscription, the fix
 - It's a static site with no tracking and no affiliate links, and the raw data is available as JSON.
 - It complements the HA Device Database: that one tracks whether a device works locally, while this one tracks paywalls added *after* purchase, including non-smart-home gear (fitness bikes, bassinets, embroidery machines).
 
-It's small (10 devices). If you've been burned by one that's missing, a PR or even an issue with a link would help. Link: <URL>
+It's small (13 devices). If you've been burned by one that's missing, a PR or even an issue with a link would help. Link: <URL>
 
 ## r/selfhosted
 
@@ -57,3 +57,5 @@ Each one is an easy start: the case is known, a contributor only needs to confir
 2. **Add Peloton used-equipment activation fee.** Category `fitness`, lock type `subscription`. Peloton added a one-off fee to activate second-hand bikes and treads in 2024. Needs Peloton's support page plus one press source, and an alternative if one exists (for example apps that read the bike's sensors directly).
 3. **Add BMW heated-seat subscription (later dropped).** Category `car`, lock type `subscription`. Needs two sources for both the introduction and BMW's 2023 reversal. No alternative to link: we don't link to coding/unlocking guides (see CONTRIBUTING on DRM).
 4. **Add a "status" field for resolved cases** (feature request, code). Some locks get reversed (BMW seats, Insteon relaunch). Proposal: optional `resolved` string with a date and a source; validator check plus a badge on the card. Include a test.
+5. **Add Gigaset Elements / Smart Home (help wanted: an alternative).** Category `smart-home`, lock type `cloud-required`. The cloud shut down on 29 March 2024 and the devices had no local mode. First source: <https://hackaday.com/2024/04/03/a-giga-sunset-for-gigaset-iot-devices>. Needs a second source and, ideally, a working local alternative. The community projects named by Hackaday (gigaset-elements-api, gigasetelements-ha) relied on the cloud, so they don't count as alternatives.
+6. **Add Logitech POP smart buttons (help wanted: an alternative).** Category `smart-home`, lock type `cloud-required`. Logitech ended support on 15 October 2025 and the buttons and bridge lost all functionality. Starting point: <https://www.pcworld.com/article/2936545/logitechs-smart-home-graveyard-claims-another-victim.html>. Needs a second source and a tested way to reuse the buttons, or `status: none` with an explanation.

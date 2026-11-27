@@ -1,0 +1,24 @@
+{
+  "id": "neato-botvac",
+  "device": "Neato Botvac and XV robot vacuums",
+  "maker": "Neato Robotics (Vorwerk)",
+  "category": "smart-home",
+  "lock_type": "cloud-required",
+  "locked_feature": "After Neato closed in 2023, Vorwerk promised the cloud would run for five more years (until 2028), then shut it down in late 2025. App control, cleaning schedules and room or zone selection stopped working; the robots can only be started with the physical button.",
+  "price": null,
+  "since": "2025",
+  "notes": "Reports differ on the exact shutdown date (October or November 2025).",
+  "alternatives": [
+    {
+      "name": "fang of vacuula (formerly neato-brainslug): local control via ESPHome, in development",
+      "url": "https://github.com/vacuula/fang",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://9to5mac.com/2025/10/27/neato-cloud-shutdown-is-the-latest-example-of-a-failed-company-bricking-smart-products/",
+    "https://www.engadget.com/shuttered-robot-vacuum-maker-neato-is-ending-cloud-services-sooner-than-planned-171604823.html",
+    "https://gizmodo.com/neato-robot-vacuums-return-to-dumb-mode-after-company-cuts-cloud-services-2000676827"
+  ],
+  "verified": true
+}

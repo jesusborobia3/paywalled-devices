@@ -1,0 +1,28 @@
+{
+  "id": "bose-soundtouch",
+  "device": "Bose SoundTouch speakers (SoundTouch 10, 20, 30, 300, Wireless Link and others)",
+  "maker": "Bose",
+  "category": "audio",
+  "lock_type": "cloud-required",
+  "locked_feature": "Bose shut down the SoundTouch cloud on 6 May 2026 (first announced for 18 February 2026). Cloud music services and presets stopped working.",
+  "price": null,
+  "since": "2026-05",
+  "notes": "One of the better-handled shutdowns: Bose kept a local version of the app for setup, control and grouping, said AirPlay and Spotify Connect should keep working, and published the SoundTouch Web API documentation so third parties can control the speakers locally.",
+  "alternatives": [
+    {
+      "name": "Home Assistant SoundTouch integration (local polling over the speaker's own API)",
+      "url": "https://www.home-assistant.io/integrations/soundtouch",
+      "status": "partial"
+    },
+    {
+      "name": "SoundTouch Web API documentation published by Bose",
+      "url": "https://assets.bosecreative.com/m/496577402d128874/original/SoundTouch-Web-API.pdf",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://www.androidcentral.com/accessories/smart-home/every-smart-home-brand-should-be-watching-how-bose-is-sunsetting-soundtouch-speakers",
+    "https://www.theregister.com/on-prem/2025/10/13/bose-kills-soundtouch-smart-speakers-go-dumb-in-feb/573381"
+  ],
+  "verified": true
+}

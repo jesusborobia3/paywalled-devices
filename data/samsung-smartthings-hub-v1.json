@@ -1,0 +1,34 @@
+{
+  "id": "samsung-smartthings-hub-v1",
+  "device": "Samsung SmartThings Hub (1st generation) and SmartThings Link for Nvidia Shield TV",
+  "maker": "Samsung SmartThings",
+  "category": "smart-home",
+  "lock_type": "cloud-required",
+  "locked_feature": "On 30 June 2021 Samsung ended support for the first-generation hub and the SmartThings Link, and both stopped working. Automations and scenes that relied on the hub stopped, and every Zigbee/Z-Wave device had to be re-paired by hand on a new hub.",
+  "price": "$35 discounted upgrade to a newer hub",
+  "since": "2021-06",
+  "notes": "The paired sensors and switches are standard Zigbee/Z-Wave devices and can be reused with another controller.",
+  "alternatives": [
+    {
+      "name": "Home Assistant ZHA (local Zigbee control; reuse the sensors with a USB coordinator)",
+      "url": "https://www.home-assistant.io/integrations/zha/",
+      "status": "partial"
+    },
+    {
+      "name": "Zigbee2MQTT (local Zigbee bridge)",
+      "url": "https://www.zigbee2mqtt.io/",
+      "status": "partial"
+    },
+    {
+      "name": "Home Assistant Z-Wave JS (local Z-Wave control)",
+      "url": "https://www.home-assistant.io/integrations/zwave_js/",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://hackaday.com/2021/07/19/samsung-shuttering-original-smartthings-hubs",
+    "https://www.gearbrain.com/smartthings-hub-retired-june-30-2650920659.html",
+    "https://sammobile.com/news/samsung-smartthings-link-shield-tv-hub-support-end-june-2021"
+  ],
+  "verified": true
+}
