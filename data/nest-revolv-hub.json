@@ -1,0 +1,18 @@
+{
+  "id": "nest-revolv-hub",
+  "device": "Revolv smart home hub",
+  "maker": "Revolv (Nest / Google)",
+  "category": "smart-home",
+  "lock_type": "cloud-required",
+  "locked_feature": "Nest, which bought Revolv in 2014, switched off the Revolv cloud on 15 May 2016. The hub was not designed to work without it, so it stopped working entirely.",
+  "price": null,
+  "since": "2016-05",
+  "notes": "Nest offered refunds to owners who contacted support.",
+  "alternatives": [],
+  "sources": [
+    "https://www.theregister.com/2016/04/05/nest_bricks_revolv_home_automation_hubs/",
+    "https://www.cbc.ca/news/science/revolv-bricked-1.3521927",
+    "https://www.engadget.com/2016/04/04/nest-kills-integration-with-revolv-s-smart-devices/"
+  ],
+  "verified": true
+}

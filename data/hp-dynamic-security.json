@@ -1,0 +1,24 @@
+{
+  "id": "hp-dynamic-security",
+  "device": "HP inkjet and LaserJet printers with Dynamic Security",
+  "maker": "HP",
+  "category": "printer",
+  "lock_type": "feature-removed",
+  "locked_feature": "Firmware updates labelled as security updates made printers reject third-party cartridges with cloned or non-HP chips, including cartridges that had worked before the update (first widely reported in September 2016).",
+  "price": null,
+  "since": "2016-09",
+  "notes": "HP offered an optional firmware to remove the feature in 2016. A 2025 US class-action settlement requires HP to disclose its use of Dynamic Security and to keep letting users decline firmware updates that include it.",
+  "alternatives": [
+    {
+      "name": "Decline firmware updates that include Dynamic Security (option HP must keep offering under the 2025 settlement)",
+      "url": "https://www.theregister.com/2025/03/19/hp_printer_lawsuit_settled/",
+      "status": "partial"
+    }
+  ],
+  "sources": [
+    "https://www.hp.com/us-en/newsroom/blogs/2016/dedicated-to-the-best-printing-experience.html",
+    "https://www.techdirt.com/2016/10/04/hp-issues-flimsy-mea-culpa-recent-printer-cartridge-drm-idiocy-not-enough/",
+    "https://www.theregister.com/2025/03/19/hp_printer_lawsuit_settled/"
+  ],
+  "verified": true
+}

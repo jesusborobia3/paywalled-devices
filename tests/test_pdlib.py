@@ -83,6 +83,10 @@ class LoadAndRenderTests(unittest.TestCase):
         entries = pdlib.load_entries()
         self.assertGreaterEqual(len(entries), 1)
 
+    def test_launch_threshold_ten_verified_entries(self):
+        entries = pdlib.load_entries()
+        self.assertGreaterEqual(sum(1 for e in entries if e["verified"]), 10)
+
 
 class VerificationAndLinksTests(unittest.TestCase):
     def test_verified_needs_two_distinct_sources(self):

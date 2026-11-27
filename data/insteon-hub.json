@@ -1,0 +1,24 @@
+{
+  "id": "insteon-hub",
+  "device": "Insteon Hub and Insteon switches, dimmers and sensors",
+  "maker": "Insteon (Smartlabs)",
+  "category": "smart-home",
+  "lock_type": "cloud-required",
+  "locked_feature": "In April 2022 Insteon shut down its cloud without warning: the app, schedules changed through the app, and Alexa and Google Assistant integrations stopped working. The service came back later in 2022 under new owners as a paid subscription.",
+  "price": "$39.95/year (relaunched service, 2022)",
+  "since": "2022-04",
+  "notes": "Devices talk to each other locally over powerline/RF, so wall switches kept working. Owners were warned not to factory-reset hubs while the cloud was down.",
+  "alternatives": [
+    {
+      "name": "Home Assistant Insteon integration (local, via hub or PLM modem, no Insteon app needed)",
+      "url": "https://www.home-assistant.io/integrations/insteon",
+      "status": "full"
+    }
+  ],
+  "sources": [
+    "https://www.home-assistant.io/blog/2022/04/19/for-insteon-users/",
+    "https://www.theregister.com/2022/04/19/insteon_cloud_shutdown/",
+    "https://www.gearbrain.com/insteon-smart-home-system-online-2657527712.html"
+  ],
+  "verified": true
+}

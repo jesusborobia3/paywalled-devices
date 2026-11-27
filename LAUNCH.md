@@ -3,7 +3,7 @@
 ## Checklist before posting
 
 - [ ] Create a public GitHub repo (account decision pending: phase 4c), push, and enable Pages ("GitHub Actions" source). `pages.yml` builds with `--repo-url` so the contribute links point to GitHub.
-- [ ] Have at least 10 entries (now 7). Candidates: HP Instant Ink printers (cartridges blocked without subscription), BMW heated seats (subscription, later dropped), Peloton used-bike activation fee, iRobot / Roomba cloud features, Wyze / Ring camera history, Insteon (cloud shutdown 2022) and Revolv (shutdown 2016). Each needs two sources.
+- [x] Have at least 10 entries (10, all verified with two or more sources).
 - [ ] Open the site from Pages on mobile and check search and filter.
 - [ ] Open 3 or 4 "good first issue" issues, such as "Add HP Instant Ink" with the sources already linked, so the first contributors have an easy start.
 - [ ] Read each subreddit's self-promotion rules on the day you post. r/selfhosted and r/homeassistant both limit self-promotion, so post as a contributor-wanted open dataset, not a product.
@@ -23,7 +23,7 @@ Every time a maker pulls an API or puts a feature behind a subscription, the fix
 - It's a static site with no tracking and no affiliate links, and the raw data is available as JSON.
 - It complements the HA Device Database: that one tracks whether a device works locally, while this one tracks paywalls added *after* purchase, including non-smart-home gear (fitness bikes, bassinets, embroidery machines).
 
-It's small (7 devices). If you've been burned by one that's missing, a PR or even an issue with a link would help. Link: <URL>
+It's small (10 devices). If you've been burned by one that's missing, a PR or even an issue with a link would help. Link: <URL>
 
 ## r/selfhosted
 
@@ -48,3 +48,12 @@ It's a static page built from one JSON file per device by a ~200-line Python scr
 What I'd love from HN: missing cases (with a source), and opinions on the inclusion rule. Right now it's "locked or removed *after* purchase", plus devices that can't be used without a paid app you only find out about after buying. That second group is the fuzzy edge.
 
 <URL>
+
+## Good first issues (open these right after creating the repo)
+
+Each one is an easy start: the case is known, a contributor only needs to confirm the facts with two sources and write the JSON file (see CONTRIBUTING).
+
+1. **Add HP Instant Ink: cartridges disabled when the subscription ends.** Category `printer`, lock type `subscription`. Starting point: HP Support Community threads such as <https://h30434.www3.hp.com/t5/HP-Instant-Ink/Instant-Ink-cartridges-stop-working/m-p/8477406>. Needs a second, non-forum source (HP's own Instant Ink terms or press coverage). Open question for the issue: does this fit the "after purchase" rule, given the cartridges are rented?
+2. **Add Peloton used-equipment activation fee.** Category `fitness`, lock type `subscription`. Peloton added a one-off fee to activate second-hand bikes and treads in 2024. Needs Peloton's support page plus one press source, and an alternative if one exists (for example apps that read the bike's sensors directly).
+3. **Add BMW heated-seat subscription (later dropped).** Category `car`, lock type `subscription`. Needs two sources for both the introduction and BMW's 2023 reversal. No alternative to link: we don't link to coding/unlocking guides (see CONTRIBUTING on DRM).
+4. **Add a "status" field for resolved cases** (feature request, code). Some locks get reversed (BMW seats, Insteon relaunch). Proposal: optional `resolved` string with a date and a source; validator check plus a badge on the card. Include a test.
