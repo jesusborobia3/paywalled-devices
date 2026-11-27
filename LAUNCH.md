@@ -10,7 +10,7 @@
 
 ## Success threshold (2 weeks after posting)
 
-≥ 50 GitHub stars **or** ≥ 3 external PRs with new devices. Below that: archive it and write up the lessons.
+> 100 GitHub stars **or** > 5 external PRs with new devices. Below that: archive it and write up the lessons.
 
 ## r/homeassistant
 
