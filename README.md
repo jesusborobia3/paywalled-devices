@@ -40,6 +40,10 @@ Related but different: the [Home Assistant Device Database](https://www.home-ass
 python3 -m unittest discover -s tests -v
 ```
 
+## Related
+
+- [data-act-access](https://github.com/jesusborobia3/data-act-access): how to get your device data from each maker under the EU Data Act.
+
 ## Licence
 
 Code: MIT. Data: CC BY 4.0. See [CONTRIBUTING.md](CONTRIBUTING.md) to add a device.
